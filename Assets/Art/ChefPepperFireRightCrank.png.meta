@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: dad871efa1fbced4a8ef1424a1a0e370
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -492211485073451980
+    second: ChefPepperFireRightCrank_0
+  - first:
+      213: 5093925733583118217
+    second: ChefPepperFireRightCrank_1
+  - first:
+      213: -4061276328024966932
+    second: ChefPepperFireRightCrank_2
+  - first:
+      213: 1641842839402763418
+    second: ChefPepperFireRightCrank_3
+  - first:
+      213: -3284589156507116345
+    second: ChefPepperFireRightCrank_4
+  - first:
+      213: -7450448657506466580
+    second: ChefPepperFireRightCrank_5
+  - first:
+      213: 1253898644396336532
+    second: ChefPepperFireRightCrank_6
+  - first:
+      213: -6943246162437674427
+    second: ChefPepperFireRightCrank_7
+  - first:
+      213: 7639350232987647455
+    second: ChefPepperFireRightCrank_8
+  - first:
+      213: -7377338295140122534
+    second: ChefPepperFireRightCrank_9
+  - first:
+      213: -7286592987538731601
+    second: ChefPepperFireRightCrank_10
+  - first:
+      213: -6310596982020951127
+    second: ChefPepperFireRightCrank_11
+  - first:
+      213: -8806536141757522963
+    second: ChefPepperFireRightCrank_12
+  - first:
+      213: 3475310609944953361
+    second: ChefPepperFireRightCrank_13
+  - first:
+      213: -5252562828231915257
+    second: ChefPepperFireRightCrank_14
+  - first:
+      213: -2388146529952388648
+    second: ChefPepperFireRightCrank_15
+  - first:
+      213: 4517151835751532527
+    second: ChefPepperFireRightCrank_16
+  - first:
+      213: 2173777356664636817
+    second: ChefPepperFireRightCrank_17
+  - first:
+      213: -7050988252450671868
+    second: ChefPepperFireRightCrank_18
+  - first:
+      213: -7450688133640757843
+    second: ChefPepperFireRightCrank_19
+  - first:
+      213: -1234474922887163595
+    second: ChefPepperFireRightCrank_20
+  - first:
+      213: 2756383067938285912
+    second: ChefPepperFireRightCrank_21
+  - first:
+      213: 4112849714162627574
+    second: ChefPepperFireRightCrank_22
+  - first:
+      213: -6480844787043058422
+    second: ChefPepperFireRightCrank_23
+  - first:
+      213: -5838778534376044890
+    second: ChefPepperFireRightCrank_24
+  - first:
+      213: -9188592312205276262
+    second: ChefPepperFireRightCrank_25
+  - first:
+      213: -2626923702556452612
+    second: ChefPepperFireRightCrank_26
+  - first:
+      213: 4810894194060327784
+    second: ChefPepperFireRightCrank_27
+  - first:
+      213: 4100586626646712649
+    second: ChefPepperFireRightCrank_28
+  - first:
+      213: 5931996260495199450
+    second: ChefPepperFireRightCrank_29
+  - first:
+      213: -5994110668787412613
+    second: ChefPepperFireRightCrank_30
+  - first:
+      213: -8950756284706059844
+    second: ChefPepperFireRightCrank_31
+  - first:
+      213: 5144220733843617617
+    second: ChefPepperFireRightCrank_32
+  - first:
+      213: 5699005643155105534
+    second: ChefPepperFireRightCrank_33
+  - first:
+      213: -3602859617020743672
+    second: ChefPepperFireRightCrank_34
+  - first:
+      213: -8687132958644613306
+    second: ChefPepperFireRightCrank_35
+  - first:
+      213: -2659230926358993514
+    second: ChefPepperFireRightCrank_36
+  - first:
+      213: -7171121233580827232
+    second: ChefPepperFireRightCrank_37
+  - first:
+      213: 6695245270650451120
+    second: ChefPepperFireRightCrank_38
+  - first:
+      213: 1658271890176693415
+    second: ChefPepperFireRightCrank_39
+  - first:
+      213: 5514099562495320583
+    second: ChefPepperFireRightCrank_40
+  - first:
+      213: 9137199282113985438
+    second: ChefPepperFireRightCrank_41
+  - first:
+      213: 3840067623088854412
+    second: ChefPepperFireRightCrank_42
+  - first:
+      213: -4405401806235821175
+    second: ChefPepperFireRightCrank_43
+  - first:
+      213: -2566527980515541369
+    second: ChefPepperFireRightCrank_44
+  - first:
+      213: 1678732375329222946
+    second: ChefPepperFireRightCrank_45
+  - first:
+      213: -6089431650578889617
+    second: ChefPepperFireRightCrank_46
+  - first:
+      213: 6619915919547630431
+    second: ChefPepperFireRightCrank_47
+  - first:
+      213: -8831982665904534536
+    second: ChefPepperFireRightCrank_48
+  - first:
+      213: 7584168160360326226
+    second: ChefPepperFireRightCrank_49
+  - first:
+      213: -6992025209513150462
+    second: ChefPepperFireRightCrank_50
+  - first:
+      213: 8385125316571621173
+    second: ChefPepperFireRightCrank_51
+  - first:
+      213: 559185541858306012
+    second: ChefPepperFireRightCrank_52
+  - first:
+      213: -4491657051306006989
+    second: ChefPepperFireRightCrank_53
+  - first:
+      213: -1239883103397003529
+    second: ChefPepperFireRightCrank_54
+  - first:
+      213: 705175534479690741
+    second: ChefPepperFireRightCrank_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 702
+        width: 363
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43454dd13405b29f0800000000000000
+      internalID: -492211485073451980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_1
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1043
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f5176477241b640800000000000000
+      internalID: 5093925733583118217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 720
+        width: 357
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce87e5d72b273a7c0800000000000000
+      internalID: -4061276328024966932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_3
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 1046
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94de931d5ff8c610800000000000000
+      internalID: 1641842839402763418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_4
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 718
+        width: 305
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc1b4d809bca62d0800000000000000
+      internalID: -3284589156507116345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_5
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 694
+        width: 415
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce48a009b60ba9890800000000000000
+      internalID: -7450448657506466580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_6
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 861
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49566937c2eb66110800000000000000
+      internalID: 1253898644396336532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 809
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54aeec3f662a4af90800000000000000
+      internalID: -6943246162437674427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_8
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 769
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddb608df8c640a60800000000000000
+      internalID: 7639350232987647455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_9
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 739
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50894a48ed6e9990800000000000000
+      internalID: -7377338295140122534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadc6eaa842d0ea90800000000000000
+      internalID: -7286592987538731601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 325
+        width: 365
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a33df5da714c68a0800000000000000
+      internalID: -6310596982020951127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_12
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 703
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb57e0c906e8c580800000000000000
+      internalID: -8806536141757522963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 712
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1124ae53698ca3030800000000000000
+      internalID: 3475310609944953361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_14
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 347
+        width: 365
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709c0dedfe52b17b0800000000000000
+      internalID: -5252562828231915257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_15
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 649
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d92b9a42699bded0800000000000000
+      internalID: -2388146529952388648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_16
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 362
+        width: 317
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7497669a520be30800000000000000
+      internalID: 4517151835751532527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_17
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 695
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19588cc1dfeca2e10800000000000000
+      internalID: 2173777356664636817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_18
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 346
+        width: 396
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403b939ca8bd52e90800000000000000
+      internalID: -7050988252450671868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_19
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 684
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daddf1e2e96d99890800000000000000
+      internalID: -7450688133640757843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_20
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 665
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531de2129934edee0800000000000000
+      internalID: -1234474922887163595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 615
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859ec5ddbc3a04620800000000000000
+      internalID: 2756383067938285912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_22
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 607
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3fa333607c31930800000000000000
+      internalID: 4112849714162627574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_23
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 605
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d3bdfc00a6f06a0800000000000000
+      internalID: -6480844787043058422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_24
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 601
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a60750bbdd78fea0800000000000000
+      internalID: -5838778534376044890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_25
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 582
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b8e1da9ff8b7080800000000000000
+      internalID: -9188592312205276262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_26
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 537
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf891118fca4b8bd0800000000000000
+      internalID: -2626923702556452612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_27
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 463
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b74f0c7cab3c240800000000000000
+      internalID: 4810894194060327784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_28
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 477
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941aef3afc538e830800000000000000
+      internalID: 4100586626646712649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_29
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 430
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc03cb7b2fa25250800000000000000
+      internalID: 5931996260495199450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_30
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 374
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b711c8ada14a0dca0800000000000000
+      internalID: -5994110668787412613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_31
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 378
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9000b059688c380800000000000000
+      internalID: -8950756284706059844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_32
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 378
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157b2fe8081f36740800000000000000
+      internalID: 5144220733843617617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_33
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 356
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6e435107fe61f40800000000000000
+      internalID: 5699005643155105534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_34
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 378
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800f0ef5442100ec0800000000000000
+      internalID: -3602859617020743672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_35
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 293
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f466bb99a117780800000000000000
+      internalID: -8687132958644613306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_36
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 285
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695a3aacf83881bd0800000000000000
+      internalID: -2659230926358993514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_37
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 341
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad57277b3f0b7c90800000000000000
+      internalID: -7171121233580827232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_38
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 361
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4fb39c91a4aec50800000000000000
+      internalID: 6695245270650451120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_39
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 358
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a45ffa8f7d530710800000000000000
+      internalID: 1658271890176693415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_40
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 362
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702abae4654068c40800000000000000
+      internalID: 5514099562495320583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 341
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bbb5c065addce70800000000000000
+      internalID: 9137199282113985438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_42
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 323
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8590bb5829aa4530800000000000000
+      internalID: 3840067623088854412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_43
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 19
+        width: 301
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b1376e56edcd2c0800000000000000
+      internalID: -4405401806235821175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_44
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 234
+        width: 37
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e3547566cd16cd0800000000000000
+      internalID: -2566527980515541369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_45
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 0
+        width: 403
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2213278733e0c4710800000000000000
+      internalID: 1678732375329222946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_46
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 228
+        width: 94
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64893f4d2efd7ba0800000000000000
+      internalID: -6089431650578889617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_47
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 305
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53079b747aaedb50800000000000000
+      internalID: 6619915919547630431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_48
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 306
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb4a582f8e7e6580800000000000000
+      internalID: -8831982665904534536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_49
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 279
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254ea1b52c0604960800000000000000
+      internalID: 7584168160360326226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_50
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 238
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20874660e1657fe90800000000000000
+      internalID: -6992025209513150462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_51
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 266
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537e2639c03fd5470800000000000000
+      internalID: 8385125316571621173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_52
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 177
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7aff1a940a2c700800000000000000
+      internalID: 559185541858306012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_53
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 87
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336e60ca5bd6aa1c0800000000000000
+      internalID: -4491657051306006989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_54
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 104
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe330bf2ec0bcee0800000000000000
+      internalID: -1239883103397003529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefPepperFireRightCrank_55
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 64
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb45f4996949c900800000000000000
+      internalID: 705175534479690741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChefPepperFireRightCrank_0: -492211485073451980
+      ChefPepperFireRightCrank_1: 5093925733583118217
+      ChefPepperFireRightCrank_10: -7286592987538731601
+      ChefPepperFireRightCrank_11: -6310596982020951127
+      ChefPepperFireRightCrank_12: -8806536141757522963
+      ChefPepperFireRightCrank_13: 3475310609944953361
+      ChefPepperFireRightCrank_14: -5252562828231915257
+      ChefPepperFireRightCrank_15: -2388146529952388648
+      ChefPepperFireRightCrank_16: 4517151835751532527
+      ChefPepperFireRightCrank_17: 2173777356664636817
+      ChefPepperFireRightCrank_18: -7050988252450671868
+      ChefPepperFireRightCrank_19: -7450688133640757843
+      ChefPepperFireRightCrank_2: -4061276328024966932
+      ChefPepperFireRightCrank_20: -1234474922887163595
+      ChefPepperFireRightCrank_21: 2756383067938285912
+      ChefPepperFireRightCrank_22: 4112849714162627574
+      ChefPepperFireRightCrank_23: -6480844787043058422
+      ChefPepperFireRightCrank_24: -5838778534376044890
+      ChefPepperFireRightCrank_25: -9188592312205276262
+      ChefPepperFireRightCrank_26: -2626923702556452612
+      ChefPepperFireRightCrank_27: 4810894194060327784
+      ChefPepperFireRightCrank_28: 4100586626646712649
+      ChefPepperFireRightCrank_29: 5931996260495199450
+      ChefPepperFireRightCrank_3: 1641842839402763418
+      ChefPepperFireRightCrank_30: -5994110668787412613
+      ChefPepperFireRightCrank_31: -8950756284706059844
+      ChefPepperFireRightCrank_32: 5144220733843617617
+      ChefPepperFireRightCrank_33: 5699005643155105534
+      ChefPepperFireRightCrank_34: -3602859617020743672
+      ChefPepperFireRightCrank_35: -8687132958644613306
+      ChefPepperFireRightCrank_36: -2659230926358993514
+      ChefPepperFireRightCrank_37: -7171121233580827232
+      ChefPepperFireRightCrank_38: 6695245270650451120
+      ChefPepperFireRightCrank_39: 1658271890176693415
+      ChefPepperFireRightCrank_4: -3284589156507116345
+      ChefPepperFireRightCrank_40: 5514099562495320583
+      ChefPepperFireRightCrank_41: 9137199282113985438
+      ChefPepperFireRightCrank_42: 3840067623088854412
+      ChefPepperFireRightCrank_43: -4405401806235821175
+      ChefPepperFireRightCrank_44: -2566527980515541369
+      ChefPepperFireRightCrank_45: 1678732375329222946
+      ChefPepperFireRightCrank_46: -6089431650578889617
+      ChefPepperFireRightCrank_47: 6619915919547630431
+      ChefPepperFireRightCrank_48: -8831982665904534536
+      ChefPepperFireRightCrank_49: 7584168160360326226
+      ChefPepperFireRightCrank_5: -7450448657506466580
+      ChefPepperFireRightCrank_50: -6992025209513150462
+      ChefPepperFireRightCrank_51: 8385125316571621173
+      ChefPepperFireRightCrank_52: 559185541858306012
+      ChefPepperFireRightCrank_53: -4491657051306006989
+      ChefPepperFireRightCrank_54: -1239883103397003529
+      ChefPepperFireRightCrank_55: 705175534479690741
+      ChefPepperFireRightCrank_6: 1253898644396336532
+      ChefPepperFireRightCrank_7: -6943246162437674427
+      ChefPepperFireRightCrank_8: 7639350232987647455
+      ChefPepperFireRightCrank_9: -7377338295140122534
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

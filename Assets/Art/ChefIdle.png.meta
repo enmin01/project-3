@@ -1,0 +1,3445 @@
+fileFormatVersion: 2
+guid: b158f25d67e06c441b593d5698437c9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7621855772582419199
+    second: ChefIdle_0
+  - first:
+      213: -5097569773038235770
+    second: ChefIdle_1
+  - first:
+      213: -8904539829299823711
+    second: ChefIdle_2
+  - first:
+      213: 4052629494726177533
+    second: ChefIdle_3
+  - first:
+      213: 8145067757056716660
+    second: ChefIdle_4
+  - first:
+      213: -2661045445119052995
+    second: ChefIdle_5
+  - first:
+      213: -1058930883354885243
+    second: ChefIdle_6
+  - first:
+      213: 801207751817412927
+    second: ChefIdle_7
+  - first:
+      213: -7566264191466956727
+    second: ChefIdle_8
+  - first:
+      213: -4617149179201232406
+    second: ChefIdle_9
+  - first:
+      213: -6094937449862531823
+    second: ChefIdle_10
+  - first:
+      213: 2969054801080514329
+    second: ChefIdle_11
+  - first:
+      213: 4131938806870400039
+    second: ChefIdle_12
+  - first:
+      213: 5177653673588772520
+    second: ChefIdle_13
+  - first:
+      213: 3451103631888794751
+    second: ChefIdle_14
+  - first:
+      213: -9069472126231405118
+    second: ChefIdle_15
+  - first:
+      213: 680834122813424680
+    second: ChefIdle_16
+  - first:
+      213: -686015950471082243
+    second: ChefIdle_17
+  - first:
+      213: -1411423012326632312
+    second: ChefIdle_18
+  - first:
+      213: 7723541316275387479
+    second: ChefIdle_19
+  - first:
+      213: -3129462468669584032
+    second: ChefIdle_20
+  - first:
+      213: -4244066909977831043
+    second: ChefIdle_21
+  - first:
+      213: -764294734613861568
+    second: ChefIdle_22
+  - first:
+      213: -3179153117444348576
+    second: ChefIdle_23
+  - first:
+      213: -9053788720744474229
+    second: ChefIdle_24
+  - first:
+      213: 7756899487863827259
+    second: ChefIdle_25
+  - first:
+      213: -7967484046711151385
+    second: ChefIdle_26
+  - first:
+      213: -3875978125807239423
+    second: ChefIdle_27
+  - first:
+      213: -6100833341903634709
+    second: ChefIdle_28
+  - first:
+      213: -778926880135016051
+    second: ChefIdle_29
+  - first:
+      213: 1135058985936320887
+    second: ChefIdle_30
+  - first:
+      213: 5149457392757517161
+    second: ChefIdle_31
+  - first:
+      213: -5005057401822873928
+    second: ChefIdle_32
+  - first:
+      213: -5442251315894888819
+    second: ChefIdle_33
+  - first:
+      213: 1346674405952991676
+    second: ChefIdle_34
+  - first:
+      213: -8497176748938315711
+    second: ChefIdle_35
+  - first:
+      213: -4723974956009858829
+    second: ChefIdle_36
+  - first:
+      213: 4242758139544792672
+    second: ChefIdle_37
+  - first:
+      213: -6097571529608004797
+    second: ChefIdle_38
+  - first:
+      213: -6136935062725709314
+    second: ChefIdle_39
+  - first:
+      213: -3104996352609911172
+    second: ChefIdle_40
+  - first:
+      213: -8026762334942509777
+    second: ChefIdle_41
+  - first:
+      213: 4677880655254086594
+    second: ChefIdle_42
+  - first:
+      213: 8160034282822199457
+    second: ChefIdle_43
+  - first:
+      213: 8757684273190142505
+    second: ChefIdle_44
+  - first:
+      213: -2030351187413071874
+    second: ChefIdle_45
+  - first:
+      213: -3724607629318615136
+    second: ChefIdle_46
+  - first:
+      213: 8241828247645513397
+    second: ChefIdle_47
+  - first:
+      213: -2314636631485663081
+    second: ChefIdle_48
+  - first:
+      213: -5876753342777980781
+    second: ChefIdle_49
+  - first:
+      213: -8614863128463438703
+    second: ChefIdle_50
+  - first:
+      213: 128557271071311968
+    second: ChefIdle_51
+  - first:
+      213: 1261745917615893021
+    second: ChefIdle_52
+  - first:
+      213: -4236017792615301945
+    second: ChefIdle_53
+  - first:
+      213: -4628526829255689338
+    second: ChefIdle_54
+  - first:
+      213: -7343467974976042907
+    second: ChefIdle_55
+  - first:
+      213: 1707289046247878841
+    second: ChefIdle_56
+  - first:
+      213: -232924966975596872
+    second: ChefIdle_57
+  - first:
+      213: -2486426823591207356
+    second: ChefIdle_58
+  - first:
+      213: -1265554932725683686
+    second: ChefIdle_59
+  - first:
+      213: -9215687067342487944
+    second: ChefIdle_60
+  - first:
+      213: 6593910502748156170
+    second: ChefIdle_61
+  - first:
+      213: 3479078442075760376
+    second: ChefIdle_62
+  - first:
+      213: 1261668526700386353
+    second: ChefIdle_63
+  - first:
+      213: 6500999664672374089
+    second: ChefIdle_64
+  - first:
+      213: -5611541867603456484
+    second: ChefIdle_65
+  - first:
+      213: -2113542190989558423
+    second: ChefIdle_66
+  - first:
+      213: 1031975747289384871
+    second: ChefIdle_67
+  - first:
+      213: -1964288757500774939
+    second: ChefIdle_68
+  - first:
+      213: 250255522109882881
+    second: ChefIdle_69
+  - first:
+      213: 7563499792571040611
+    second: ChefIdle_70
+  - first:
+      213: -6053303909717311096
+    second: ChefIdle_71
+  - first:
+      213: 1345371269797640685
+    second: ChefIdle_72
+  - first:
+      213: 266524009092195246
+    second: ChefIdle_73
+  - first:
+      213: 7708189757142357050
+    second: ChefIdle_74
+  - first:
+      213: -5346431597181561131
+    second: ChefIdle_75
+  - first:
+      213: -5863439972888206722
+    second: ChefIdle_76
+  - first:
+      213: -5632722121935159716
+    second: ChefIdle_77
+  - first:
+      213: 7118780990406105450
+    second: ChefIdle_78
+  - first:
+      213: 2524921956550745870
+    second: ChefIdle_79
+  - first:
+      213: 4426979756118813538
+    second: ChefIdle_80
+  - first:
+      213: -1916973689702713530
+    second: ChefIdle_81
+  - first:
+      213: 976507862301845001
+    second: ChefIdle_82
+  - first:
+      213: -7470485106473941697
+    second: ChefIdle_83
+  - first:
+      213: 3353166718199118309
+    second: ChefIdle_84
+  - first:
+      213: -1158589761436843098
+    second: ChefIdle_85
+  - first:
+      213: -8799250580600596809
+    second: ChefIdle_86
+  - first:
+      213: -7085829202879705148
+    second: ChefIdle_87
+  - first:
+      213: 2672467644112971185
+    second: ChefIdle_88
+  - first:
+      213: 5149414104371380582
+    second: ChefIdle_89
+  - first:
+      213: 1262356483718813146
+    second: ChefIdle_90
+  - first:
+      213: -7779774758309719475
+    second: ChefIdle_91
+  - first:
+      213: -7726983077921300907
+    second: ChefIdle_92
+  - first:
+      213: 5683916904951648020
+    second: ChefIdle_93
+  - first:
+      213: -3691056345870458883
+    second: ChefIdle_94
+  - first:
+      213: -5249111032040852280
+    second: ChefIdle_95
+  - first:
+      213: -2581579699821642259
+    second: ChefIdle_96
+  - first:
+      213: -4184779490079857792
+    second: ChefIdle_97
+  - first:
+      213: -8365163531230894861
+    second: ChefIdle_98
+  - first:
+      213: -8963601875913409471
+    second: ChefIdle_99
+  - first:
+      213: 1288007474227051273
+    second: ChefIdle_100
+  - first:
+      213: 6070110092398799011
+    second: ChefIdle_101
+  - first:
+      213: -4780347225906381852
+    second: ChefIdle_102
+  - first:
+      213: 8880545652847146680
+    second: ChefIdle_103
+  - first:
+      213: 1631013840354045273
+    second: ChefIdle_104
+  - first:
+      213: 7398711573574572036
+    second: ChefIdle_105
+  - first:
+      213: 6444784578246809755
+    second: ChefIdle_106
+  - first:
+      213: -936497676887622468
+    second: ChefIdle_107
+  - first:
+      213: 3511141965599875757
+    second: ChefIdle_108
+  - first:
+      213: -7984224783026025469
+    second: ChefIdle_109
+  - first:
+      213: 2756385847846720213
+    second: ChefIdle_110
+  - first:
+      213: -1972142513734914509
+    second: ChefIdle_111
+  - first:
+      213: -2166257518766587250
+    second: ChefIdle_112
+  - first:
+      213: 2516740590541997947
+    second: ChefIdle_113
+  - first:
+      213: -722843049427812930
+    second: ChefIdle_114
+  - first:
+      213: 6504677166881778308
+    second: ChefIdle_115
+  - first:
+      213: 7655108808525403896
+    second: ChefIdle_116
+  - first:
+      213: -6173684808919807751
+    second: ChefIdle_117
+  - first:
+      213: 1686951255982501198
+    second: ChefIdle_118
+  - first:
+      213: -1017222922986062669
+    second: ChefIdle_119
+  - first:
+      213: -807117746143350785
+    second: ChefIdle_120
+  - first:
+      213: 4781496527370892625
+    second: ChefIdle_121
+  - first:
+      213: -439664449751340052
+    second: ChefIdle_122
+  - first:
+      213: 3752070872517906404
+    second: ChefIdle_123
+  - first:
+      213: -5024689822338393845
+    second: ChefIdle_124
+  - first:
+      213: 5440344065955838991
+    second: ChefIdle_125
+  - first:
+      213: 1531095741436197329
+    second: ChefIdle_126
+  - first:
+      213: -1244759099938032879
+    second: ChefIdle_127
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChefIdle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 689
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105e6f1ae8ab93690800000000000000
+      internalID: -7621855772582419199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_1
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1135
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f894cac4bc149b0800000000000000
+      internalID: -5097569773038235770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_2
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 183
+        width: 619
+        height: 1063
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab344a1438bc6480800000000000000
+      internalID: -8904539829299823711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_3
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1178
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2bc6fbd05dd3830800000000000000
+      internalID: 4052629494726177533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_4
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1186
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f6ada78f7190170800000000000000
+      internalID: 8145067757056716660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_5
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1138
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33f1883441121bd0800000000000000
+      internalID: -2661045445119052995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_6
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1099
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58301f7d8fbed41f0800000000000000
+      internalID: -1058930883354885243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_7
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1035
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31cd5e84367e1b00800000000000000
+      internalID: 801207751817412927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_8
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1115
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9489ade3eca3ff690800000000000000
+      internalID: -7566264191466956727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1101
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae169b2c8479cefb0800000000000000
+      internalID: -4617149179201232406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_10
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1093
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115f7b48eae6a6ba0800000000000000
+      internalID: -6094937449862531823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_11
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1090
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91772116c93343920800000000000000
+      internalID: 2969054801080514329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_12
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1077
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c5921f378975930800000000000000
+      internalID: 4131938806870400039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1043
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae41407598bad740800000000000000
+      internalID: 5177653673588772520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_14
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1037
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74cacde778c4ef20800000000000000
+      internalID: 3451103631888794751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_15
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1055
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd9baf3723c22280800000000000000
+      internalID: -9069472126231405118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_16
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1037
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8244249070fc27900800000000000000
+      internalID: 680834122813424680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 946
+        width: 15
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe4be1b028ca76f0800000000000000
+      internalID: -686015950471082243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1022
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88495729f3e996ce0800000000000000
+      internalID: -1411423012326632312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_19
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 986
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cb5a4f7e78f2b60800000000000000
+      internalID: 7723541316275387479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_20
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1000
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d4801277ae194d0800000000000000
+      internalID: -3129462468669584032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_21
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 903
+        width: 66
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7918c3a1ab0a15c0800000000000000
+      internalID: -4244066909977831043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_22
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1010
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ba3affcfda465f0800000000000000
+      internalID: -764294734613861568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_23
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1000
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0656724651161e3d0800000000000000
+      internalID: -3179153117444348576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_24
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 990
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b895694a02b7a5280800000000000000
+      internalID: -9053788720744474229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_25
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 913
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b68848cfa06ab60800000000000000
+      internalID: 7756899487863827259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_26
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 994
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4a03a197fcd6190800000000000000
+      internalID: -7967484046711151385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_27
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 976
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f331e2e62c53ac0800000000000000
+      internalID: -3875978125807239423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_28
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 950
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee79fd266c755ba0800000000000000
+      internalID: -6100833341903634709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_29
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 887
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d819c832122b035f0800000000000000
+      internalID: -778926880135016051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_30
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 895
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77979d7422a80cf00800000000000000
+      internalID: 1135058985936320887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_31
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 847
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b2259373c867740800000000000000
+      internalID: 5149457392757517161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_32
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 782
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b678eb9fc67a8ab0800000000000000
+      internalID: -5005057401822873928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_33
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 783
+        width: 50
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86dea1334d3974b0800000000000000
+      internalID: -5442251315894888819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_34
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 799
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb130fabc3950b210800000000000000
+      internalID: 1346674405952991676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_35
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 774
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148b2dd44c6f31a80800000000000000
+      internalID: -8497176748938315711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_36
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 677
+        width: 95
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8d0336ec1117eb0800000000000000
+      internalID: -4723974956009858829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_37
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 798
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ee67f7c0e41ea30800000000000000
+      internalID: 4242758139544792672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 715
+        width: 7
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bfd290003116ba0800000000000000
+      internalID: -6097571529608004797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_39
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 742
+        width: 58
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef13898431a35daa0800000000000000
+      internalID: -6136935062725709314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_40
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 715
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e7dcda446d8e4d0800000000000000
+      internalID: -3104996352609911172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_41
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 725
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2544491f263b9090800000000000000
+      internalID: -8026762334942509777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_42
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 654
+        width: 54
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c36716ebab2be040800000000000000
+      internalID: 4677880655254086594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_43
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 685
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a860ae42f34e3170800000000000000
+      internalID: 8160034282822199457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_44
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 689
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922068e327b898970800000000000000
+      internalID: 8757684273190142505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_45
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 662
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef783f03a5eb2d3e0800000000000000
+      internalID: -2030351187413071874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_46
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 673
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af01ce48198f4cc0800000000000000
+      internalID: -3724607629318615136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_47
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 670
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6e0b8cf1bd06270800000000000000
+      internalID: 8241828247645513397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_48
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 642
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798b0344f32c0efd0800000000000000
+      internalID: -2314636631485663081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_49
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 618
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398012b98f3917ea0800000000000000
+      internalID: -5876753342777980781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_50
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 638
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c835fc0abd17880800000000000000
+      internalID: -8614863128463438703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_51
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 636
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068cf7b282ab8c100800000000000000
+      internalID: 128557271071311968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_52
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 644
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a6b402a3f928110800000000000000
+      internalID: 1261745917615893021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_53
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 648
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc3ee0d244a635c0800000000000000
+      internalID: -4236017792615301945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_54
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 652
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b79dc2f5b24cfb0800000000000000
+      internalID: -4628526829255689338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_55
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 632
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568881cb8c2c61a90800000000000000
+      internalID: -7343467974976042907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_56
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 636
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0358a875281b710800000000000000
+      internalID: 1707289046247878841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_57
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 616
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b699140afb74ccf0800000000000000
+      internalID: -232924966975596872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_58
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 0
+        width: 449
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ed7d34aff6e7dd0800000000000000
+      internalID: -2486426823591207356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_59
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 636
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a642f6e78df6ee0800000000000000
+      internalID: -1265554932725683686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_60
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 612
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87eb3e5607d4b1080800000000000000
+      internalID: -9215687067342487944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_61
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 606
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01750d8aa6428b50800000000000000
+      internalID: 6593910502748156170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_62
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 573
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f625adf86b284030800000000000000
+      internalID: 3479078442075760376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_63
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 614
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138544627d8528110800000000000000
+      internalID: 1261668526700386353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_64
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 596
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dfab150c0383a50800000000000000
+      internalID: 6500999664672374089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_65
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 519
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e8343176ccf12b0800000000000000
+      internalID: -5611541867603456484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_66
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 571
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d344843903ba2e0800000000000000
+      internalID: -2113542190989558423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_67
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 551
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7800a7970525e00800000000000000
+      internalID: 1031975747289384871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_68
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 548
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e57fd448c17db4e0800000000000000
+      internalID: -1964288757500774939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_69
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 548
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102807a4216197300800000000000000
+      internalID: 250255522109882881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_70
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 557
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36300fafcf2f6f860800000000000000
+      internalID: 7563499792571040611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_71
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 555
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88101d77a285efba0800000000000000
+      internalID: -6053303909717311096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_72
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 535
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9fd43ba08bba210800000000000000
+      internalID: 1345371269797640685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_73
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 535
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3ad069c22e2b300800000000000000
+      internalID: 266524009092195246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_74
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 504
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3456cf8ebdf8fa60800000000000000
+      internalID: 7708189757142357050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_75
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 488
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6911af9c8adc5b0800000000000000
+      internalID: -5346431597181561131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_76
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 521
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e722c261960e0aea0800000000000000
+      internalID: -5863439972888206722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_77
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 503
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ef193d21d84d1b0800000000000000
+      internalID: -5632722121935159716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_78
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 484
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6995f6089dfac260800000000000000
+      internalID: 7118780990406105450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_79
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 489
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f9ac154235a0320800000000000000
+      internalID: 2524921956550745870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 423
+        width: 6
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bae4f02aacf6d30800000000000000
+      internalID: 4426979756118813538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_81
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 462
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647ff75f59a8565e0800000000000000
+      internalID: -1916973689702713530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_82
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 470
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906a0ec1ab04d8d00800000000000000
+      internalID: 976507862301845001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_83
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 458
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3546c04061835890800000000000000
+      internalID: -7470485106473941697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_84
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 362
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9bbe64d57d88e20800000000000000
+      internalID: 3353166718199118309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_85
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 380
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3072d10ccdbefe0800000000000000
+      internalID: -1158589761436843098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_86
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 371
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6d6a5a738c2e580800000000000000
+      internalID: -8799250580600596809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_87
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 331
+        width: 30
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf044fd1e31aad90800000000000000
+      internalID: -7085829202879705148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_88
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 374
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b52419b923861520800000000000000
+      internalID: 2672467644112971185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_89
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 373
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661417c58d4667740800000000000000
+      internalID: 5149414104371380582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_90
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 363
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad598ff988ac48110800000000000000
+      internalID: 1262356483718813146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_91
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 337
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42166a8310b80490800000000000000
+      internalID: -7779774758309719475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_92
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 325
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55edb0774dd34c490800000000000000
+      internalID: -7726983077921300907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_93
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 351
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f0b747f4451ee40800000000000000
+      internalID: 5683916904951648020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_94
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 339
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff907a3fcbb6ccc0800000000000000
+      internalID: -3691056345870458883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_95
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 342
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4fe9cc3596727b0800000000000000
+      internalID: -5249111032040852280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_96
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 323
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded75c8d0f26c2cd0800000000000000
+      internalID: -2581579699821642259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_97
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 325
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0832376c93dace5c0800000000000000
+      internalID: -4184779490079857792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_98
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 290
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f42ee0c618f8eb80800000000000000
+      internalID: -8365163531230894861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_99
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 284
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cf726c593ea9380800000000000000
+      internalID: -8963601875913409471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_100
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 290
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bf95149fbefd110800000000000000
+      internalID: 1288007474227051273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_101
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 298
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8a1fcd7fc5d3450800000000000000
+      internalID: 6070110092398799011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_102
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 284
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb73d0868bc8adb0800000000000000
+      internalID: -4780347225906381852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_103
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 249
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6f79958390e3b70800000000000000
+      internalID: 8880545652847146680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_104
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 248
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d6c02427682a610800000000000000
+      internalID: 1631013840354045273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_105
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 240
+        width: 70
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408db72e9f08da660800000000000000
+      internalID: 7398711573574572036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_106
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 234
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9811509d69707950800000000000000
+      internalID: 6444784578246809755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_107
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 229
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc722c1354e003f0800000000000000
+      internalID: -936497676887622468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_108
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 201
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da22c8fc3051ab030800000000000000
+      internalID: 3511141965599875757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_109
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 196
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c0dd0bcd5523190800000000000000
+      internalID: -7984224783026025469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_110
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 27
+        width: 149
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d251dc1356a04620800000000000000
+      internalID: 2756385847846720213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_111
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 206
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e626625da81a4e0800000000000000
+      internalID: -1972142513734914509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_112
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 181
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8206e59348efe1e0800000000000000
+      internalID: -2166257518766587250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_113
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 139
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77001b9b324de220800000000000000
+      internalID: 2516740590541997947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_114
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdbe7a8312f7f5f0800000000000000
+      internalID: -722843049427812930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_115
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 140
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a25968b61454a50800000000000000
+      internalID: 6504677166881778308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_116
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 78
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6de1127e86c3a60800000000000000
+      internalID: 7655108808525403896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_117
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 66
+        width: 45
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f80c19306aa25aa0800000000000000
+      internalID: -6173684808919807751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_118
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 20
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d6c3eba31496710800000000000000
+      internalID: 1686951255982501198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_119
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 38
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcf70a142912e1f0800000000000000
+      internalID: -1017222922986062669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_120
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 40
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff2639afaa8cc4f0800000000000000
+      internalID: -807117746143350785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_121
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 39
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155b4b812c94b5240800000000000000
+      internalID: 4781496527370892625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_122
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 37
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb243c238ff5e9f0800000000000000
+      internalID: -439664449751340052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_123
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 0
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef05884498021430800000000000000
+      internalID: 3752070872517906404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_124
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 19
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09dff08a37b44ab0800000000000000
+      internalID: -5024689822338393845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_125
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 13
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cb3339a1cff7b40800000000000000
+      internalID: 5440344065955838991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_126
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 14
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9fa69f67b8f3510800000000000000
+      internalID: 1531095741436197329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChefIdle_127
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 0
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1133241913ab9bee0800000000000000
+      internalID: -1244759099938032879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChefIdle_0: -7621855772582419199
+      ChefIdle_1: -5097569773038235770
+      ChefIdle_10: -6094937449862531823
+      ChefIdle_100: 1288007474227051273
+      ChefIdle_101: 6070110092398799011
+      ChefIdle_102: -4780347225906381852
+      ChefIdle_103: 8880545652847146680
+      ChefIdle_104: 1631013840354045273
+      ChefIdle_105: 7398711573574572036
+      ChefIdle_106: 6444784578246809755
+      ChefIdle_107: -936497676887622468
+      ChefIdle_108: 3511141965599875757
+      ChefIdle_109: -7984224783026025469
+      ChefIdle_11: 2969054801080514329
+      ChefIdle_110: 2756385847846720213
+      ChefIdle_111: -1972142513734914509
+      ChefIdle_112: -2166257518766587250
+      ChefIdle_113: 2516740590541997947
+      ChefIdle_114: -722843049427812930
+      ChefIdle_115: 6504677166881778308
+      ChefIdle_116: 7655108808525403896
+      ChefIdle_117: -6173684808919807751
+      ChefIdle_118: 1686951255982501198
+      ChefIdle_119: -1017222922986062669
+      ChefIdle_12: 4131938806870400039
+      ChefIdle_120: -807117746143350785
+      ChefIdle_121: 4781496527370892625
+      ChefIdle_122: -439664449751340052
+      ChefIdle_123: 3752070872517906404
+      ChefIdle_124: -5024689822338393845
+      ChefIdle_125: 5440344065955838991
+      ChefIdle_126: 1531095741436197329
+      ChefIdle_127: -1244759099938032879
+      ChefIdle_13: 5177653673588772520
+      ChefIdle_14: 3451103631888794751
+      ChefIdle_15: -9069472126231405118
+      ChefIdle_16: 680834122813424680
+      ChefIdle_17: -686015950471082243
+      ChefIdle_18: -1411423012326632312
+      ChefIdle_19: 7723541316275387479
+      ChefIdle_2: -8904539829299823711
+      ChefIdle_20: -3129462468669584032
+      ChefIdle_21: -4244066909977831043
+      ChefIdle_22: -764294734613861568
+      ChefIdle_23: -3179153117444348576
+      ChefIdle_24: -9053788720744474229
+      ChefIdle_25: 7756899487863827259
+      ChefIdle_26: -7967484046711151385
+      ChefIdle_27: -3875978125807239423
+      ChefIdle_28: -6100833341903634709
+      ChefIdle_29: -778926880135016051
+      ChefIdle_3: 4052629494726177533
+      ChefIdle_30: 1135058985936320887
+      ChefIdle_31: 5149457392757517161
+      ChefIdle_32: -5005057401822873928
+      ChefIdle_33: -5442251315894888819
+      ChefIdle_34: 1346674405952991676
+      ChefIdle_35: -8497176748938315711
+      ChefIdle_36: -4723974956009858829
+      ChefIdle_37: 4242758139544792672
+      ChefIdle_38: -6097571529608004797
+      ChefIdle_39: -6136935062725709314
+      ChefIdle_4: 8145067757056716660
+      ChefIdle_40: -3104996352609911172
+      ChefIdle_41: -8026762334942509777
+      ChefIdle_42: 4677880655254086594
+      ChefIdle_43: 8160034282822199457
+      ChefIdle_44: 8757684273190142505
+      ChefIdle_45: -2030351187413071874
+      ChefIdle_46: -3724607629318615136
+      ChefIdle_47: 8241828247645513397
+      ChefIdle_48: -2314636631485663081
+      ChefIdle_49: -5876753342777980781
+      ChefIdle_5: -2661045445119052995
+      ChefIdle_50: -8614863128463438703
+      ChefIdle_51: 128557271071311968
+      ChefIdle_52: 1261745917615893021
+      ChefIdle_53: -4236017792615301945
+      ChefIdle_54: -4628526829255689338
+      ChefIdle_55: -7343467974976042907
+      ChefIdle_56: 1707289046247878841
+      ChefIdle_57: -232924966975596872
+      ChefIdle_58: -2486426823591207356
+      ChefIdle_59: -1265554932725683686
+      ChefIdle_6: -1058930883354885243
+      ChefIdle_60: -9215687067342487944
+      ChefIdle_61: 6593910502748156170
+      ChefIdle_62: 3479078442075760376
+      ChefIdle_63: 1261668526700386353
+      ChefIdle_64: 6500999664672374089
+      ChefIdle_65: -5611541867603456484
+      ChefIdle_66: -2113542190989558423
+      ChefIdle_67: 1031975747289384871
+      ChefIdle_68: -1964288757500774939
+      ChefIdle_69: 250255522109882881
+      ChefIdle_7: 801207751817412927
+      ChefIdle_70: 7563499792571040611
+      ChefIdle_71: -6053303909717311096
+      ChefIdle_72: 1345371269797640685
+      ChefIdle_73: 266524009092195246
+      ChefIdle_74: 7708189757142357050
+      ChefIdle_75: -5346431597181561131
+      ChefIdle_76: -5863439972888206722
+      ChefIdle_77: -5632722121935159716
+      ChefIdle_78: 7118780990406105450
+      ChefIdle_79: 2524921956550745870
+      ChefIdle_8: -7566264191466956727
+      ChefIdle_80: 4426979756118813538
+      ChefIdle_81: -1916973689702713530
+      ChefIdle_82: 976507862301845001
+      ChefIdle_83: -7470485106473941697
+      ChefIdle_84: 3353166718199118309
+      ChefIdle_85: -1158589761436843098
+      ChefIdle_86: -8799250580600596809
+      ChefIdle_87: -7085829202879705148
+      ChefIdle_88: 2672467644112971185
+      ChefIdle_89: 5149414104371380582
+      ChefIdle_9: -4617149179201232406
+      ChefIdle_90: 1262356483718813146
+      ChefIdle_91: -7779774758309719475
+      ChefIdle_92: -7726983077921300907
+      ChefIdle_93: 5683916904951648020
+      ChefIdle_94: -3691056345870458883
+      ChefIdle_95: -5249111032040852280
+      ChefIdle_96: -2581579699821642259
+      ChefIdle_97: -4184779490079857792
+      ChefIdle_98: -8365163531230894861
+      ChefIdle_99: -8963601875913409471
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

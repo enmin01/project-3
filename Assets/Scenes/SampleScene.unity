@@ -1,0 +1,4598 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 9
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 12
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 0
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 1
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 2
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    accuratePlacement: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &519420028
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 519420032}
+  - component: {fileID: 519420031}
+  - component: {fileID: 519420029}
+  - component: {fileID: 519420030}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!81 &519420029
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+--- !u!114 &519420030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_Version: 2
+--- !u!20 &519420031
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_FocalLength: 50
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 34
+  orthographic: 1
+  orthographic size: 5.7
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 0
+  m_HDR: 1
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &519420032
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &619394800
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 619394802}
+  - component: {fileID: 619394801}
+  m_Layer: 0
+  m_Name: Global Light 2D
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &619394801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 619394800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ComponentVersion: 1
+  m_LightType: 4
+  m_BlendStyleIndex: 0
+  m_FalloffIntensity: 0.5
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_LightVolumeIntensity: 1
+  m_LightVolumeIntensityEnabled: 0
+  m_ApplyToSortingLayers: 00000000
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowIntensityEnabled: 0
+  m_ShadowIntensity: 0.75
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_Vertices:
+  - position: {x: 0.9985302, y: 0.9985302, z: 0}
+    color: {r: 0.70710677, g: 0.70710677, b: 0, a: 0}
+    uv: {x: 0, y: 0}
+  - position: {x: 0.9985302, y: 0.9985302, z: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    uv: {x: 0, y: 0}
+  - position: {x: -0.9985302, y: 0.9985302, z: 0}
+    color: {r: -0.70710677, g: 0.70710677, b: 0, a: 0}
+    uv: {x: 0, y: 0}
+  - position: {x: -0.9985302, y: 0.9985302, z: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    uv: {x: 0, y: 0}
+  - position: {x: -0.99853003, y: -0.9985304, z: 0}
+    color: {r: -0.70710665, g: -0.7071069, b: 0, a: 0}
+    uv: {x: 0, y: 0}
+  - position: {x: -0.99853003, y: -0.9985304, z: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    uv: {x: 0, y: 0}
+  - position: {x: 0.99853003, y: -0.9985304, z: 0}
+    color: {r: 0.70710665, g: -0.7071069, b: 0, a: 0}
+    uv: {x: 0, y: 0}
+  - position: {x: 0.99853003, y: -0.9985304, z: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    uv: {x: 0, y: 0}
+  - position: {x: 0, y: 0, z: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    uv: {x: 0, y: 0}
+  m_Triangles: 030001000800020000000100030002000100050003000800040002000300050004000300070005000800060004000500070006000500010007000800000006000700010000000700
+  m_LocalBounds:
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+  m_PointLightInnerAngle: 360
+  m_PointLightOuterAngle: 360
+  m_PointLightInnerRadius: 0
+  m_PointLightOuterRadius: 1
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: -0.5, y: 0.5, z: 0}
+--- !u!4 &619394802
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 619394800}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &820000001
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000002}
+  m_Layer: 0
+  m_Name: Kitchen
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000004}
+  - {fileID: 820000294}
+  - {fileID: 820000300}
+  - {fileID: 820000306}
+  - {fileID: 820000312}
+  - {fileID: 820000318}
+  - {fileID: 820000324}
+  m_Father: {fileID: 0}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &820000003
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000004}
+  m_Layer: 0
+  m_Name: Checkerboard Floor
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000004
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000003}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000006}
+  - {fileID: 820000009}
+  - {fileID: 820000012}
+  - {fileID: 820000015}
+  - {fileID: 820000018}
+  - {fileID: 820000021}
+  - {fileID: 820000024}
+  - {fileID: 820000027}
+  - {fileID: 820000030}
+  - {fileID: 820000033}
+  - {fileID: 820000036}
+  - {fileID: 820000039}
+  - {fileID: 820000042}
+  - {fileID: 820000045}
+  - {fileID: 820000048}
+  - {fileID: 820000051}
+  - {fileID: 820000054}
+  - {fileID: 820000057}
+  - {fileID: 820000060}
+  - {fileID: 820000063}
+  - {fileID: 820000066}
+  - {fileID: 820000069}
+  - {fileID: 820000072}
+  - {fileID: 820000075}
+  - {fileID: 820000078}
+  - {fileID: 820000081}
+  - {fileID: 820000084}
+  - {fileID: 820000087}
+  - {fileID: 820000090}
+  - {fileID: 820000093}
+  - {fileID: 820000096}
+  - {fileID: 820000099}
+  - {fileID: 820000102}
+  - {fileID: 820000105}
+  - {fileID: 820000108}
+  - {fileID: 820000111}
+  - {fileID: 820000114}
+  - {fileID: 820000117}
+  - {fileID: 820000120}
+  - {fileID: 820000123}
+  - {fileID: 820000126}
+  - {fileID: 820000129}
+  - {fileID: 820000132}
+  - {fileID: 820000135}
+  - {fileID: 820000138}
+  - {fileID: 820000141}
+  - {fileID: 820000144}
+  - {fileID: 820000147}
+  - {fileID: 820000150}
+  - {fileID: 820000153}
+  - {fileID: 820000156}
+  - {fileID: 820000159}
+  - {fileID: 820000162}
+  - {fileID: 820000165}
+  - {fileID: 820000168}
+  - {fileID: 820000171}
+  - {fileID: 820000174}
+  - {fileID: 820000177}
+  - {fileID: 820000180}
+  - {fileID: 820000183}
+  - {fileID: 820000186}
+  - {fileID: 820000189}
+  - {fileID: 820000192}
+  - {fileID: 820000195}
+  - {fileID: 820000198}
+  - {fileID: 820000201}
+  - {fileID: 820000204}
+  - {fileID: 820000207}
+  - {fileID: 820000210}
+  - {fileID: 820000213}
+  - {fileID: 820000216}
+  - {fileID: 820000219}
+  - {fileID: 820000222}
+  - {fileID: 820000225}
+  - {fileID: 820000228}
+  - {fileID: 820000231}
+  - {fileID: 820000234}
+  - {fileID: 820000237}
+  - {fileID: 820000240}
+  - {fileID: 820000243}
+  - {fileID: 820000246}
+  - {fileID: 820000249}
+  - {fileID: 820000252}
+  - {fileID: 820000255}
+  - {fileID: 820000258}
+  - {fileID: 820000261}
+  - {fileID: 820000264}
+  - {fileID: 820000267}
+  - {fileID: 820000270}
+  - {fileID: 820000273}
+  - {fileID: 820000276}
+  - {fileID: 820000279}
+  - {fileID: 820000282}
+  - {fileID: 820000285}
+  - {fileID: 820000288}
+  - {fileID: 820000291}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &820000005
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000006}
+  - component: {fileID: 820000007}
+  m_Layer: 0
+  m_Name: Tile 1-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000006
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000005}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000007
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000005}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000008
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000009}
+  - component: {fileID: 820000010}
+  m_Layer: 0
+  m_Name: Tile 2-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000009
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000008}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000010
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000008}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000011
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000012}
+  - component: {fileID: 820000013}
+  m_Layer: 0
+  m_Name: Tile 3-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000012
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000011}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000013
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000011}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000014
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000015}
+  - component: {fileID: 820000016}
+  m_Layer: 0
+  m_Name: Tile 4-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000015
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000014}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000016
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000014}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000017
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000018}
+  - component: {fileID: 820000019}
+  m_Layer: 0
+  m_Name: Tile 5-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000018
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000017}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000019
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000017}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000020
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000021}
+  - component: {fileID: 820000022}
+  m_Layer: 0
+  m_Name: Tile 6-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000021
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000020}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000022
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000020}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000023
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000024}
+  - component: {fileID: 820000025}
+  m_Layer: 0
+  m_Name: Tile 7-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000024
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000023}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000025
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000023}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000026
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000027}
+  - component: {fileID: 820000028}
+  m_Layer: 0
+  m_Name: Tile 8-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000027
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000026}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000028
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000026}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000029
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000030}
+  - component: {fileID: 820000031}
+  m_Layer: 0
+  m_Name: Tile 9-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000030
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000029}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000031
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000029}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000032
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000033}
+  - component: {fileID: 820000034}
+  m_Layer: 0
+  m_Name: Tile 10-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000033
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000032}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000034
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000032}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000035
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000036}
+  - component: {fileID: 820000037}
+  m_Layer: 0
+  m_Name: Tile 11-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000036
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000035}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000037
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000035}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000038
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000039}
+  - component: {fileID: 820000040}
+  m_Layer: 0
+  m_Name: Tile 12-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000039
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000038}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: -3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000040
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000038}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000041
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000042}
+  - component: {fileID: 820000043}
+  m_Layer: 0
+  m_Name: Tile 1-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000042
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000041}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000043
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000041}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000044
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000045}
+  - component: {fileID: 820000046}
+  m_Layer: 0
+  m_Name: Tile 2-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000045
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000044}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000046
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000044}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000047
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000048}
+  - component: {fileID: 820000049}
+  m_Layer: 0
+  m_Name: Tile 3-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000048
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000047}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000049
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000047}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000050
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000051}
+  - component: {fileID: 820000052}
+  m_Layer: 0
+  m_Name: Tile 4-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000051
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000050}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000052
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000050}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000053
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000054}
+  - component: {fileID: 820000055}
+  m_Layer: 0
+  m_Name: Tile 5-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000054
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000053}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000055
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000053}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000056
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000057}
+  - component: {fileID: 820000058}
+  m_Layer: 0
+  m_Name: Tile 6-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000057
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000056}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000058
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000056}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000059
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000060}
+  - component: {fileID: 820000061}
+  m_Layer: 0
+  m_Name: Tile 7-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000060
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000059}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000061
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000059}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000062
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000063}
+  - component: {fileID: 820000064}
+  m_Layer: 0
+  m_Name: Tile 8-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000063
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000062}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000064
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000062}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000065
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000066}
+  - component: {fileID: 820000067}
+  m_Layer: 0
+  m_Name: Tile 9-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000066
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000065}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000067
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000065}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000068
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000069}
+  - component: {fileID: 820000070}
+  m_Layer: 0
+  m_Name: Tile 10-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000069
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000068}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000070
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000068}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000071
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000072}
+  - component: {fileID: 820000073}
+  m_Layer: 0
+  m_Name: Tile 11-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000072
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000071}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000073
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000071}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000074
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000075}
+  - component: {fileID: 820000076}
+  m_Layer: 0
+  m_Name: Tile 12-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000075
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000074}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: -2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000076
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000074}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000077
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000078}
+  - component: {fileID: 820000079}
+  m_Layer: 0
+  m_Name: Tile 1-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000078
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000077}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000079
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000077}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000080
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000081}
+  - component: {fileID: 820000082}
+  m_Layer: 0
+  m_Name: Tile 2-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000081
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000080}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000082
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000080}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000083
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000084}
+  - component: {fileID: 820000085}
+  m_Layer: 0
+  m_Name: Tile 3-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000084
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000083}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000085
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000083}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000086
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000087}
+  - component: {fileID: 820000088}
+  m_Layer: 0
+  m_Name: Tile 4-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000087
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000086}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000088
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000086}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000089
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000090}
+  - component: {fileID: 820000091}
+  m_Layer: 0
+  m_Name: Tile 5-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000090
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000089}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000091
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000089}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000092
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000093}
+  - component: {fileID: 820000094}
+  m_Layer: 0
+  m_Name: Tile 6-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000093
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000092}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000094
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000092}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000095
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000096}
+  - component: {fileID: 820000097}
+  m_Layer: 0
+  m_Name: Tile 7-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000096
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000095}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000097
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000095}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000098
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000099}
+  - component: {fileID: 820000100}
+  m_Layer: 0
+  m_Name: Tile 8-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000099
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000098}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000100
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000098}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000101
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000102}
+  - component: {fileID: 820000103}
+  m_Layer: 0
+  m_Name: Tile 9-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000102
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000101}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000103
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000101}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000104
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000105}
+  - component: {fileID: 820000106}
+  m_Layer: 0
+  m_Name: Tile 10-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000105
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000104}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000106
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000104}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000107
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000108}
+  - component: {fileID: 820000109}
+  m_Layer: 0
+  m_Name: Tile 11-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000108
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000107}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000109
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000107}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000110
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000111}
+  - component: {fileID: 820000112}
+  m_Layer: 0
+  m_Name: Tile 12-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000111
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000110}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: -1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000112
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000110}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000113
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000114}
+  - component: {fileID: 820000115}
+  m_Layer: 0
+  m_Name: Tile 1-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000114
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000113}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000115
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000113}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000116
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000117}
+  - component: {fileID: 820000118}
+  m_Layer: 0
+  m_Name: Tile 2-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000117
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000116}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000118
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000116}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000119
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000120}
+  - component: {fileID: 820000121}
+  m_Layer: 0
+  m_Name: Tile 3-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000120
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000119}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000121
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000119}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000122
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000123}
+  - component: {fileID: 820000124}
+  m_Layer: 0
+  m_Name: Tile 4-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000123
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000122}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000124
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000122}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000125
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000126}
+  - component: {fileID: 820000127}
+  m_Layer: 0
+  m_Name: Tile 5-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000126
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000125}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000127
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000125}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000128
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000129}
+  - component: {fileID: 820000130}
+  m_Layer: 0
+  m_Name: Tile 6-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000129
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000128}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000130
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000128}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000131
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000132}
+  - component: {fileID: 820000133}
+  m_Layer: 0
+  m_Name: Tile 7-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000132
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000131}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000133
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000131}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000134
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000135}
+  - component: {fileID: 820000136}
+  m_Layer: 0
+  m_Name: Tile 8-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000135
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000134}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000136
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000134}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000137
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000138}
+  - component: {fileID: 820000139}
+  m_Layer: 0
+  m_Name: Tile 9-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000138
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000137}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000139
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000137}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000140
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000141}
+  - component: {fileID: 820000142}
+  m_Layer: 0
+  m_Name: Tile 10-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000141
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000140}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000142
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000140}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000143
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000144}
+  - component: {fileID: 820000145}
+  m_Layer: 0
+  m_Name: Tile 11-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000144
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000143}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000145
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000143}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000146
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000147}
+  - component: {fileID: 820000148}
+  m_Layer: 0
+  m_Name: Tile 12-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000147
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000146}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: -0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000148
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000146}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000149
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000150}
+  - component: {fileID: 820000151}
+  m_Layer: 0
+  m_Name: Tile 1-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000150
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000149}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000151
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000149}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000152
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000153}
+  - component: {fileID: 820000154}
+  m_Layer: 0
+  m_Name: Tile 2-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000153
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000152}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000154
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000152}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000155
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000156}
+  - component: {fileID: 820000157}
+  m_Layer: 0
+  m_Name: Tile 3-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000156
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000155}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000157
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000155}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000158
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000159}
+  - component: {fileID: 820000160}
+  m_Layer: 0
+  m_Name: Tile 4-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000159
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000158}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000160
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000158}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000161
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000162}
+  - component: {fileID: 820000163}
+  m_Layer: 0
+  m_Name: Tile 5-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000162
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000161}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000163
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000161}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000164
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000165}
+  - component: {fileID: 820000166}
+  m_Layer: 0
+  m_Name: Tile 6-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000165
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000164}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000166
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000164}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000167
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000168}
+  - component: {fileID: 820000169}
+  m_Layer: 0
+  m_Name: Tile 7-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000168
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000167}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000169
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000167}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000170
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000171}
+  - component: {fileID: 820000172}
+  m_Layer: 0
+  m_Name: Tile 8-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000171
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000170}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000172
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000170}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000173
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000174}
+  - component: {fileID: 820000175}
+  m_Layer: 0
+  m_Name: Tile 9-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000174
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000173}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000175
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000173}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000176
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000177}
+  - component: {fileID: 820000178}
+  m_Layer: 0
+  m_Name: Tile 10-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000177
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000176}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000178
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000176}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000179
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000180}
+  - component: {fileID: 820000181}
+  m_Layer: 0
+  m_Name: Tile 11-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000180
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000179}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000181
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000179}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000182
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000183}
+  - component: {fileID: 820000184}
+  m_Layer: 0
+  m_Name: Tile 12-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000183
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000182}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000184
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000182}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000185
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000186}
+  - component: {fileID: 820000187}
+  m_Layer: 0
+  m_Name: Tile 1-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000186
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000185}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000187
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000185}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000188
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000189}
+  - component: {fileID: 820000190}
+  m_Layer: 0
+  m_Name: Tile 2-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000189
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000188}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000190
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000188}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000191
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000192}
+  - component: {fileID: 820000193}
+  m_Layer: 0
+  m_Name: Tile 3-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000192
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000191}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000193
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000191}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000194
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000195}
+  - component: {fileID: 820000196}
+  m_Layer: 0
+  m_Name: Tile 4-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000195
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000194}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000196
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000194}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000197
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000198}
+  - component: {fileID: 820000199}
+  m_Layer: 0
+  m_Name: Tile 5-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000198
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000197}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000199
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000197}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000200
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000201}
+  - component: {fileID: 820000202}
+  m_Layer: 0
+  m_Name: Tile 6-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000201
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000200}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000202
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000200}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000203
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000204}
+  - component: {fileID: 820000205}
+  m_Layer: 0
+  m_Name: Tile 7-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000204
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000203}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000205
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000203}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000206
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000207}
+  - component: {fileID: 820000208}
+  m_Layer: 0
+  m_Name: Tile 8-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000207
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000206}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000208
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000206}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000209
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000210}
+  - component: {fileID: 820000211}
+  m_Layer: 0
+  m_Name: Tile 9-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000210
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000209}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000211
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000209}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000212
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000213}
+  - component: {fileID: 820000214}
+  m_Layer: 0
+  m_Name: Tile 10-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000213
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000212}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000214
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000212}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000215
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000216}
+  - component: {fileID: 820000217}
+  m_Layer: 0
+  m_Name: Tile 11-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000216
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000215}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000217
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000215}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000218
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000219}
+  - component: {fileID: 820000220}
+  m_Layer: 0
+  m_Name: Tile 12-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000219
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000218}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: 1.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000220
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000218}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000221
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000222}
+  - component: {fileID: 820000223}
+  m_Layer: 0
+  m_Name: Tile 1-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000222
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000221}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000223
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000221}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000224
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000225}
+  - component: {fileID: 820000226}
+  m_Layer: 0
+  m_Name: Tile 2-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000225
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000224}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000226
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000224}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000227
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000228}
+  - component: {fileID: 820000229}
+  m_Layer: 0
+  m_Name: Tile 3-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000228
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000227}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000229
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000227}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000230
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000231}
+  - component: {fileID: 820000232}
+  m_Layer: 0
+  m_Name: Tile 4-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000231
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000230}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000232
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000230}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000233
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000234}
+  - component: {fileID: 820000235}
+  m_Layer: 0
+  m_Name: Tile 5-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000234
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000233}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000235
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000233}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000236
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000237}
+  - component: {fileID: 820000238}
+  m_Layer: 0
+  m_Name: Tile 6-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000237
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000236}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000238
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000236}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000239
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000240}
+  - component: {fileID: 820000241}
+  m_Layer: 0
+  m_Name: Tile 7-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000240
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000239}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000241
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000239}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000242
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000243}
+  - component: {fileID: 820000244}
+  m_Layer: 0
+  m_Name: Tile 8-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000243
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000242}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000244
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000242}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000245
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000246}
+  - component: {fileID: 820000247}
+  m_Layer: 0
+  m_Name: Tile 9-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000246
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000245}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000247
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000245}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000248
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000249}
+  - component: {fileID: 820000250}
+  m_Layer: 0
+  m_Name: Tile 10-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000249
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000248}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000250
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000248}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000251
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000252}
+  - component: {fileID: 820000253}
+  m_Layer: 0
+  m_Name: Tile 11-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000252
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000251}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000253
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000251}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000254
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000255}
+  - component: {fileID: 820000256}
+  m_Layer: 0
+  m_Name: Tile 12-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000255
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000254}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: 2.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000256
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000254}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000257
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000258}
+  - component: {fileID: 820000259}
+  m_Layer: 0
+  m_Name: Tile 1-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000258
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000257}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000259
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000257}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000260
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000261}
+  - component: {fileID: 820000262}
+  m_Layer: 0
+  m_Name: Tile 2-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000261
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000260}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000262
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000260}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000263
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000264}
+  - component: {fileID: 820000265}
+  m_Layer: 0
+  m_Name: Tile 3-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000264
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000263}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000265
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000263}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000266
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000267}
+  - component: {fileID: 820000268}
+  m_Layer: 0
+  m_Name: Tile 4-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000267
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000266}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000268
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000266}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000269
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000270}
+  - component: {fileID: 820000271}
+  m_Layer: 0
+  m_Name: Tile 5-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000270
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000269}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000271
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000269}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000272
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000273}
+  - component: {fileID: 820000274}
+  m_Layer: 0
+  m_Name: Tile 6-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000273
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000272}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000274
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000272}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000275
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000276}
+  - component: {fileID: 820000277}
+  m_Layer: 0
+  m_Name: Tile 7-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000276
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000275}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000277
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000275}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000278
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000279}
+  - component: {fileID: 820000280}
+  m_Layer: 0
+  m_Name: Tile 8-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000279
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000278}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000280
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000278}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000281
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000282}
+  - component: {fileID: 820000283}
+  m_Layer: 0
+  m_Name: Tile 9-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000282
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000281}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000283
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000281}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000284
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000285}
+  - component: {fileID: 820000286}
+  m_Layer: 0
+  m_Name: Tile 10-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000285
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000284}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000286
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000284}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000287
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000288}
+  - component: {fileID: 820000289}
+  m_Layer: 0
+  m_Name: Tile 11-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000288
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000287}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000289
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000287}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.91, g: 0.78, b: 0.61, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000290
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000291}
+  - component: {fileID: 820000292}
+  m_Layer: 0
+  m_Name: Tile 12-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000291
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000290}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.5, y: 3.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000004}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000292
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000290}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: -2
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.98, g: 0.89, b: 0.73, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000293
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000294}
+  - component: {fileID: 820000295}
+  m_Layer: 0
+  m_Name: North Wall
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000294
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000293}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 4.2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000297}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &820000295
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000293}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Size: {x: 12.8, y: 0.4}
+  m_EdgeRadius: 0
+--- !u!1 &820000296
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000297}
+  - component: {fileID: 820000298}
+  m_Layer: 0
+  m_Name: Surface
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000297
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000296}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 12.8, y: 0.4, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000294}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000298
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000296}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000299
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000300}
+  - component: {fileID: 820000301}
+  m_Layer: 0
+  m_Name: South Wall
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000300
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000299}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -4.2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000303}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &820000301
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000299}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Size: {x: 12.8, y: 0.4}
+  m_EdgeRadius: 0
+--- !u!1 &820000302
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000303}
+  - component: {fileID: 820000304}
+  m_Layer: 0
+  m_Name: Surface
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000303
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000302}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 12.8, y: 0.4, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000300}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000304
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000302}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000305
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000306}
+  - component: {fileID: 820000307}
+  m_Layer: 0
+  m_Name: West Wall
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000306
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000305}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.2, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000309}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &820000307
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000305}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Size: {x: 0.4, y: 8}
+  m_EdgeRadius: 0
+--- !u!1 &820000308
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000309}
+  - component: {fileID: 820000310}
+  m_Layer: 0
+  m_Name: Surface
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000309
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000308}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.4, y: 8, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000306}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000310
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000308}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000311
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000312}
+  - component: {fileID: 820000313}
+  m_Layer: 0
+  m_Name: East Wall
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000312
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000311}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.2, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000315}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &820000313
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000311}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Size: {x: 0.4, y: 8}
+  m_EdgeRadius: 0
+--- !u!1 &820000314
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000315}
+  - component: {fileID: 820000316}
+  m_Layer: 0
+  m_Name: Surface
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000315
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000314}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.4, y: 8, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000312}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000316
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000314}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000317
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000318}
+  - component: {fileID: 820000319}
+  m_Layer: 0
+  m_Name: Prep Counter
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000318
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000317}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.4, y: 2.9, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000321}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &820000319
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000317}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Size: {x: 3.5, y: 1}
+  m_EdgeRadius: 0
+--- !u!1 &820000320
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000321}
+  - component: {fileID: 820000322}
+  m_Layer: 0
+  m_Name: Surface
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000321
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000320}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3.5, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000318}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000322
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000320}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.43, g: 0.51, b: 0.57, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000323
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000324}
+  - component: {fileID: 820000325}
+  m_Layer: 0
+  m_Name: Range
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000324
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000323}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.7, y: 2.9, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000327}
+  - {fileID: 820000330}
+  - {fileID: 820000333}
+  - {fileID: 820000336}
+  m_Father: {fileID: 820000002}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &820000325
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000323}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Size: {x: 2.8, y: 1}
+  m_EdgeRadius: 0
+--- !u!1 &820000326
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000327}
+  - component: {fileID: 820000328}
+  m_Layer: 0
+  m_Name: Surface
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000327
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000326}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 2.8, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000324}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000328
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000326}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.43, g: 0.51, b: 0.57, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000329
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000330}
+  - component: {fileID: 820000331}
+  m_Layer: 0
+  m_Name: Burner 1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000330
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000329}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.85, y: 0, z: 0}
+  m_LocalScale: {x: 0.48, y: 0.48, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000324}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000331
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000329}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 1
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000332
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000333}
+  - component: {fileID: 820000334}
+  m_Layer: 0
+  m_Name: Burner 2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000333
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000332}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.48, y: 0.48, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000324}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000334
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000332}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 1
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000335
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000336}
+  - component: {fileID: 820000337}
+  m_Layer: 0
+  m_Name: Burner 3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000336
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000335}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.85, y: 0, z: 0}
+  m_LocalScale: {x: 0.48, y: 0.48, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000324}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000337
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000335}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 1
+  m_Sprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  m_Color: {r: 0.18, g: 0.43, b: 0.42, a: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &820000338
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000339}
+  - component: {fileID: 820000340}
+  - component: {fileID: 820000341}
+  - component: {fileID: 820000342}
+  - component: {fileID: 820000363}
+  - component: {fileID: 820000362}
+  - component: {fileID: 820000361}
+  - component: {fileID: 820000364}
+  - component: {fileID: 820000365}
+  m_Layer: 0
+  m_Name: Chef
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000339
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 820000344}
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!50 &820000340
+Rigidbody2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  serializedVersion: 5
+  m_BodyType: 0
+  m_Simulated: 1
+  m_Mass: 1
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Interpolate: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!58 &820000341
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Density: 1
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 3
+  m_Radius: 0.37
+--- !u!114 &820000342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 0f8b09a40d27ee44fa1140a19733dd1e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  moveSpeed: 5
+--- !u!114 &820000361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 964e758bfceb417e8a96bf807423d67f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  chefSprite: {fileID: 820000345}
+  pepperSprite: {fileID: 21300000, guid: ecd3394f460b4ce5acff5952dce9f502, type: 3}
+  firingFrames:
+  - {fileID: 21300000, guid: bdfacb867a51421cbf2f8baae16b05fb, type: 3}
+  - {fileID: 21300000, guid: 7787de2fb220408cbc97f2d86568041f, type: 3}
+  - {fileID: 21300000, guid: 8ee624c2147e4930b641677ce926c289, type: 3}
+  - {fileID: 21300000, guid: ede19c5548594771b9378266b9265c58, type: 3}
+  - {fileID: 21300000, guid: ff12786e7d954f768b250de8a68d892a, type: 3}
+  - {fileID: 21300000, guid: 722c5de9afbe4929971b85bb33c4b106, type: 3}
+  - {fileID: 21300000, guid: 5ab7f627a289443f9a8cb6f10262f389, type: 3}
+  - {fileID: 21300000, guid: 19aff19bde544883b4a3fd1502d7b40a, type: 3}
+  - {fileID: 21300000, guid: 32b2dbf7071b4022bdd53b0cc142b797, type: 3}
+  - {fileID: 21300000, guid: 26fbbfad2d2d4cecb1fc64452c116f8a, type: 3}
+  - {fileID: 21300000, guid: 552a05d1464c4126a16a4f5b9c1d877a, type: 3}
+  - {fileID: 21300000, guid: 6f28475626b74006b278a2ed1ef659a4, type: 3}
+  framesPerSecond: 8
+  shotsPerSecond: 12
+  pepperSpeed: 14
+--- !u!1 &820000343
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 820000344}
+  - component: {fileID: 820000345}
+  m_Layer: 0
+  m_Name: Chef Sprite
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &820000344
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000343}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.14, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 820000339}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &820000345
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000343}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 3
+  m_Sprite: {fileID: 21300000, guid: 40632b9999404a7cae84a03936ecfee9, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_WasSpriteAssigned: 1
+
+--- !u!114 &820000362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: f7b269b4e8464fe89ce1561a52f105e5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &820000364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 33a6cf19c87f4934b8f26ad13b61678c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  pepperShots:
+  - {fileID: 8300000, guid: ea3c52db4ae368f4bf4a39bee387d71a, type: 3}
+  - {fileID: 8300000, guid: ccc6fdf785a2e2e85cdde4dd574cbd5d, type: 3}
+  - {fileID: 8300000, guid: ebc0e102d141c746fe0a5544321e2ffb, type: 3}
+  shotgunShots:
+  - {fileID: 8300000, guid: 81b42a64b41aa50b2fc2935c4cad848e, type: 3}
+  - {fileID: 8300000, guid: 278e0f91299732c52f77b3e688b8ce00, type: 3}
+  wetImpacts:
+  - {fileID: 8300000, guid: 0d41406d62bb04e9584cc035e1d68f14, type: 3}
+  - {fileID: 8300000, guid: 9656a090a7b745afd86053388bc253ac, type: 3}
+  - {fileID: 8300000, guid: 588f9b463284a5966229f2af5745da7e, type: 3}
+  ultimateSequence: {fileID: 8300000, guid: be634a6bedd7f3e843024ed1cb88f208, type: 3}
+  masterVolume: 0.8
+  gunVolume: 0.22
+  shotgunVolume: 0.34
+  impactVolume: 0.18
+  ultimateVolume: 0.65
+--- !u!114 &820000365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: acb012ea9c4f4fe7839b97a828b1dbd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  visual: {fileID: 820000345}
+  frames:
+  - {fileID: 21300000, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300002, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300004, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300006, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300008, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300010, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300012, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+  - {fileID: 21300014, guid: 04461a0ba10f31e04cbe3692dd3454f1, type: 3}
+--- !u!114 &820000363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 820000338}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 8fce73c8c43f4897aa6321f351a544f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  visual: {fileID: 820000345}
+  frames:
+  - {fileID: 21300000, guid: 84a2907b229f44328a495ea978416e4d, type: 3}
+  - {fileID: 21300000, guid: fc56ee82e3f742d3a42b6ba0dec0bcbc, type: 3}
+  - {fileID: 21300000, guid: 0cd08397230e499a902b59057ad3c129, type: 3}
+  - {fileID: 21300000, guid: 8f2c165f9e974dcdb27851c9461dcc41, type: 3}
+  - {fileID: 21300000, guid: 683d0f320f7b4aca9717ce862acf830f, type: 3}
+  - {fileID: 21300000, guid: 5ff3d837eb294e92800439a6049934f2, type: 3}
+  - {fileID: 21300000, guid: 8cd9bc16f6424092b1592a35c4dd6a81, type: 3}
+  - {fileID: 21300000, guid: 103183d17c8d461186ec3aff4ca27946, type: 3}
+  - {fileID: 21300000, guid: 09506eec3493427885309914d5225628, type: 3}
+  - {fileID: 21300000, guid: 8a5f2c15228840fa9dc9f283418176b0, type: 3}
+  - {fileID: 21300000, guid: 1f514e85ee504077b7f45bb55fb16cee, type: 3}
+  - {fileID: 21300000, guid: 37c8476fd9ce41d9b27599c373f2328c, type: 3}
+  - {fileID: 21300000, guid: 5d241e93839747c881381b2fabf7bad9, type: 3}
+  - {fileID: 21300000, guid: e110ea15b4ff4ec196fb8c4a290e75b3, type: 3}
+  - {fileID: 21300000, guid: 58158a3714474db1af67cf55f83e4910, type: 3}
+  - {fileID: 21300000, guid: 93f5db459146471f83eb8a179c9ee2c5, type: 3}
+  - {fileID: 21300000, guid: 63af30974e9c4a6189f3f95574adadbf, type: 3}
+  - {fileID: 21300000, guid: 71193cae96294ac1bc41984469c1c25d, type: 3}
+  - {fileID: 21300000, guid: cf27bd19a21b4dc88e95375994133465, type: 3}
+  - {fileID: 21300000, guid: b13ead7307b44906bfc35e748399bde0, type: 3}
+  - {fileID: 21300000, guid: e449951025f647e78ec9345cd5d26e77, type: 3}
+  - {fileID: 21300000, guid: a0038672c6eb4ad884172ff20bc31932, type: 3}
+  - {fileID: 21300000, guid: 5b7941963cfa40509ddd9fb0575b72a3, type: 3}
+  - {fileID: 21300000, guid: 398127cedb934248920e47a1b9e206d6, type: 3}
+  - {fileID: 21300000, guid: 44b71abf71f14339a42a3aa0d979b131, type: 3}
+  - {fileID: 21300000, guid: f07beb2938bb44259612400156645ba5, type: 3}
+  - {fileID: 21300000, guid: 40ee4298fc9c40619c6c5d16cca091fc, type: 3}
+  - {fileID: 21300000, guid: 576ad3f9891a471b9d7306656e47acf4, type: 3}
+  - {fileID: 21300000, guid: 263f36cbcc8f4a6ca1d6d818da8af649, type: 3}
+  - {fileID: 21300000, guid: 904b8745ab6a492baca3de71e40c3f4a, type: 3}
+  - {fileID: 21300000, guid: 692fd63230474175a138c1dda65a8203, type: 3}
+  - {fileID: 21300000, guid: c50cd3b901b148b4babb3b7389d7aa84, type: 3}
+  framesPerSecond: 8

@@ -1,0 +1,16 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.vs/
+/.idea/
+/.integration-backup/
+/.integration-source/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/*.csproj
+/*.sln
+/*.slnx
